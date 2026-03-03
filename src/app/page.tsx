@@ -89,16 +89,16 @@ export default function LandingPage() {
           tagIcon={Wrench}
           features={[
             {
-              title: "Screen Replacement",              description: "Professional LCD and OLED screen replacement with quality assurance",              imageSrc: "http://img.b2bpic.net/free-photo/high-angle-elder-woman-disinfecting-her-smartphone_23-2148492282.jpg",              imageAlt: "Screen replacement service",              button: { text: "Learn More", href: "#" },
+              title: "Screen Replacement",              description: "Professional LCD and OLED screen replacement with quality assurance",              imageSrc: "http://img.b2bpic.net/free-photo/high-angle-elder-woman-disinfecting-her-smartphone_23-2148492282.jpg?_wi=1",              imageAlt: "Screen replacement service",              button: { text: "Learn More", href: "#" },
             },
             {
               title: "Battery Service",              description: "Battery replacement, health checks, and power optimization",              imageSrc: "http://img.b2bpic.net/free-psd/smartphone-battery-replacement-service-social-media-cover-design-template_47987-25406.jpg",              imageAlt: "Battery replacement",              button: { text: "Learn More", href: "#" },
             },
             {
-              title: "Device Protection",              description: "Premium cases, screen protectors, and protective accessories",              imageSrc: "http://img.b2bpic.net/free-vector/mobile-phone-case-design_1175-329.jpg",              imageAlt: "Phone case and protection products",              button: { text: "Learn More", href: "#" },
+              title: "Device Protection",              description: "Premium cases, screen protectors, and protective accessories",              imageSrc: "http://img.b2bpic.net/free-vector/mobile-phone-case-design_1175-329.jpg?_wi=1",              imageAlt: "Phone case and protection products",              button: { text: "Learn More", href: "#" },
             },
             {
-              title: "Charging Solutions",              description: "Quality charging cables, power banks, and fast chargers",              imageSrc: "http://img.b2bpic.net/free-photo/usb-cable-type-c-blue-background_58702-4578.jpg",              imageAlt: "Charging cables and accessories",              button: { text: "Learn More", href: "#" },
+              title: "Charging Solutions",              description: "Quality charging cables, power banks, and fast chargers",              imageSrc: "http://img.b2bpic.net/free-photo/usb-cable-type-c-blue-background_58702-4578.jpg?_wi=1",              imageAlt: "Charging cables and accessories",              button: { text: "Learn More", href: "#" },
             },
           ]}
           gridVariant="two-columns-alternating-heights"
@@ -118,16 +118,16 @@ export default function LandingPage() {
           tagIcon={ShoppingCart}
           products={[
             {
-              id: "screen-protector",              name: "Tempered Glass Screen Protector",              price: "$12.99",              variant: "For All Models",              imageSrc: "http://img.b2bpic.net/free-photo/high-angle-elder-woman-disinfecting-her-smartphone_23-2148492282.jpg",              imageAlt: "Tempered glass screen protector",              isFavorited: false,
+              id: "screen-protector",              name: "Tempered Glass Screen Protector",              price: "$12.99",              variant: "For All Models",              imageSrc: "http://img.b2bpic.net/free-photo/high-angle-elder-woman-disinfecting-her-smartphone_23-2148492282.jpg?_wi=2",              imageAlt: "Tempered glass screen protector",              isFavorited: false,
             },
             {
-              id: "protective-case",              name: "Premium Protective Phone Case",              price: "$24.99",              variant: "Shock Resistant",              imageSrc: "http://img.b2bpic.net/free-vector/mobile-phone-case-design_1175-329.jpg",              imageAlt: "Premium protective phone case",              isFavorited: false,
+              id: "protective-case",              name: "Premium Protective Phone Case",              price: "$24.99",              variant: "Shock Resistant",              imageSrc: "http://img.b2bpic.net/free-vector/mobile-phone-case-design_1175-329.jpg?_wi=2",              imageAlt: "Premium protective phone case",              isFavorited: false,
             },
             {
-              id: "usb-cable",              name: "Durable USB-C Charging Cable",              price: "$9.99",              variant: "Fast Charging",              imageSrc: "http://img.b2bpic.net/free-photo/usb-cable-type-c-blue-background_58702-4578.jpg",              imageAlt: "USB-C charging cable",              isFavorited: false,
+              id: "usb-cable",              name: "Durable USB-C Charging Cable",              price: "$9.99",              variant: "Fast Charging",              imageSrc: "http://img.b2bpic.net/free-photo/usb-cable-type-c-blue-background_58702-4578.jpg?_wi=2",              imageAlt: "USB-C charging cable",              isFavorited: false,
             },
             {
-              id: "power-bank",              name: "20000mAh Power Bank",              price: "$34.99",              variant: "Dual Port",              imageSrc: "http://img.b2bpic.net/free-photo/usb-cable-type-c-blue-background_58702-4578.jpg",              imageAlt: "Power bank with dual charging ports",              isFavorited: false,
+              id: "power-bank",              name: "20000mAh Power Bank",              price: "$34.99",              variant: "Dual Port",              imageSrc: "http://img.b2bpic.net/free-photo/usb-cable-type-c-blue-background_58702-4578.jpg?_wi=3",              imageAlt: "Power bank with dual charging ports",              isFavorited: false,
             },
           ]}
           gridVariant="uniform-all-items-equal"
@@ -148,10 +148,10 @@ export default function LandingPage() {
           testimonials={[
             {
               id: "1",              name: "Sarah Johnson",              handle: "@sarah_j",              testimonial: "Amazing service! My phone screen was fixed in just 2 hours. The technician was professional and the price was very fair. Highly recommend!",              rating: 5,
-              imageSrc: "http://img.b2bpic.net/free-photo/happy-satisfied-customer-making-ok-gesture_74855-2298.jpg",              imageAlt: "Sarah Johnson"},
+              imageSrc: "http://img.b2bpic.net/free-photo/happy-satisfied-customer-making-ok-gesture_74855-2298.jpg?_wi=1",              imageAlt: "Sarah Johnson"},
             {
               id: "2",              name: "Michael Chen",              handle: "@m_chen",              testimonial: "Best phone repair shop in town. They fixed my battery issue and even gave me a protective case for free. Great customer service!",              rating: 5,
-              imageSrc: "http://img.b2bpic.net/free-photo/smiling-young-businessman-suit-looking-camera-meeting_1163-4654.jpg",              imageAlt: "Michael Chen"},
+              imageSrc: "http://img.b2bpic.net/free-photo/smiling-young-businessman-suit-looking-camera-meeting_1163-4654.jpg?_wi=1",              imageAlt: "Michael Chen"},
             {
               id: "3",              name: "Emily Rodriguez",              handle: "@emily_r",              testimonial: "Very professional team. My charging port was replaced perfectly and they explained everything clearly. Worth every penny!",              rating: 5,
               imageSrc: "http://img.b2bpic.net/free-photo/smiling-middle-aged-woman-showing-ok-sign_1262-17571.jpg",              imageAlt: "Emily Rodriguez"},
@@ -160,10 +160,10 @@ export default function LandingPage() {
               imageSrc: "http://img.b2bpic.net/free-photo/positive-customer-approving-new-offer_1262-17151.jpg",              imageAlt: "David Kim"},
             {
               id: "5",              name: "Jessica Martinez",              handle: "@jess_mart",              testimonial: "My phone fell and the screen shattered. They fixed it the same day at a reasonable price. Very satisfied with their work!",              rating: 5,
-              imageSrc: "http://img.b2bpic.net/free-photo/happy-satisfied-customer-making-ok-gesture_74855-2298.jpg",              imageAlt: "Jessica Martinez"},
+              imageSrc: "http://img.b2bpic.net/free-photo/happy-satisfied-customer-making-ok-gesture_74855-2298.jpg?_wi=2",              imageAlt: "Jessica Martinez"},
             {
               id: "6",              name: "Robert Wong",              handle: "@r_wong",              testimonial: "Excellent repairs and fantastic customer support. They went above and beyond to help me. Definitely coming back!",              rating: 5,
-              imageSrc: "http://img.b2bpic.net/free-photo/smiling-young-businessman-suit-looking-camera-meeting_1163-4654.jpg",              imageAlt: "Robert Wong"},
+              imageSrc: "http://img.b2bpic.net/free-photo/smiling-young-businessman-suit-looking-camera-meeting_1163-4654.jpg?_wi=2",              imageAlt: "Robert Wong"},
           ]}
           showRating={true}
           textboxLayout="default"
